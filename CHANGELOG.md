@@ -1,3 +1,9 @@
+## [1.19.0](https://github.com/kenany/renovate-config/compare/1.18.0...1.19.0) (2026-11-29)
+
+### Features
+
+* automerge minor vitest updates ([6ed26d9](https://github.com/kenany/renovate-config/commit/6ed26d9ca4feff032738cbd470cf5dcdd9d32719))
+
 ## [1.18.0](https://github.com/kenany/renovate-config/compare/1.17.1...1.18.0) (2026-11-26)
 
 ### Features
